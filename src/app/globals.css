@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main: #0aad0a;
+  --color-main-dark: #078807;
+  --color-main-light: #e8f8e8;
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1f2937;
+}
+
+/* hide the scrollbar on the horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  outline: none;
+  background: white;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input-field:focus {
+  border-color: var(--color-main);
+  box-shadow: 0 0 0 3px rgba(10, 173, 10, 0.15);
+}
+.input-field.has-error {
+  border-color: #ef4444;
+}
+
+.btn-main {
+  background: var(--color-main);
+  color: white;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  font-weight: 500;
+  transition: background 0.15s, opacity 0.15s;
+  cursor: pointer;
+}
+.btn-main:hover:not(:disabled) {
+  background: var(--color-main-dark);
+}
+.btn-main:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
